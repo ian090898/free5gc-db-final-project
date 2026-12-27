@@ -1,6 +1,6 @@
 # free5GC DB Access Abstraction — Final Project
 
-**Team:** DB Team (郭少庭、喻紘羿、張荏荃 馬資閔)
+**Team:** DB Team (郭少庭、喻紘羿、張荏荃、馬資閔)
 
 This project decouples free5GC business logic from database-specific APIs using database interfaces, factories and backend implementations. NRF, UDR, PCF, CHF, BSF, SCP and Webconsole include MongoDB and PostgreSQL implementations. The remaining NFs retain their upstream implementations. The source is a fixed integration snapshot of the experiment versions, not a claim that every component supports PostgreSQL.
 
