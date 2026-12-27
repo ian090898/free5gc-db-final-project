@@ -15,7 +15,9 @@ make nfs
 make webconsole
 ```
 
-The upstream configuration files are retained. For an actual deployment, review the addresses, interfaces, certificates and database credentials. The public upstream example certificates/keys are for testing only, not production credentials.
+The upstream configuration files are retained. For an actual deployment, review the addresses, interfaces, certificates and database credentials.
+
+**Runtime certificates:** the 14 upstream example private-key files (`cert/*.key`) are intentionally excluded from this public submission. The original public certificates and public key are retained as references only. Before running services that require TLS, IPsec or token-signing keys, generate your own appropriate key pairs, certificate chain and trust roots locally and update the NF configuration paths accordingly. Do not commit private keys. This exclusion does not affect the NF or database backend source code.
 
 ## Database selection
 
